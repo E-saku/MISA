@@ -1,6 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Dockerの本番ビルドに必要（standalone モード）
+  output: "standalone",
   async rewrites() {
     return [
       {
